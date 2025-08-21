@@ -1,0 +1,41 @@
+body{
+ background: rgb(143, 96, 49);
+ color:rgb(28, 3, 3);
+ Border 0px ;
+font-family: "Comic Neue", cursive;
+    }
+
+    header{
+        border-bottom: solid 1px  rgb(0, 0, 0);
+        padding: 20px;
+        font-size: 30px;
+    }
+
+    .VideoPrincipal{
+        background-color: rgb(126, 132, 127);
+        padding-bottom: 75px;
+        padding-top: 75px;
+       
+    }
+   
+    .texto{
+        padding-right: 7%;
+    }
+
+    h1{
+        font-size: 45px;
+    }
+
+    p{
+        font-size: 25px;
+    }
+
+    section{
+ display: flex;
+        justify-content: center;
+    }
+
+    img{
+        height: 225px;
+
+    }
